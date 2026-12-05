@@ -1,15 +1,16 @@
+
 public class GameAsset {
 
     private int id;
     private String name;
     private String description;
-    private double price;
+    private double goldPrice;
 
-    public GameAsset(int id, String name, String description, double price) {
+    public GameAsset(int id, String name, String description, double goldPrice) {
         this.id = id;
         this.name = name;
         this.description = description;
-        this.price = price;
+        this.goldPrice = goldPrice;
     }
 
     @Override
@@ -17,6 +18,6 @@ public class GameAsset {
         return "Asset ID: " + id +
                 "\nName: " + name +
                 "\nDescription: " + description +
-                "\nPrice: $" + price;
+                "\nPrice: " + goldPrice + " Gold";
     }
 }

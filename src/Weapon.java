@@ -3,10 +3,10 @@ public class Weapon extends GameAsset {
     private String weaponType;
     private int damage;
 
-    public Weapon(int id, String name, String description, double price,
+    public Weapon(int id, String name, String description, double goldPrice,
                   String weaponType, int damage) {
 
-        super(id, name, description, price);
+        super(id, name, description, goldPrice);
 
         this.weaponType = weaponType;
         this.damage = damage;

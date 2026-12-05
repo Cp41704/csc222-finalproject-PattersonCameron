@@ -3,10 +3,10 @@ public class Armor extends GameAsset {
     private String armorType;
     private int defenseRating;
 
-    public Armor(int id, String name, String description, double price,
+    public Armor(int id, String name, String description, double goldPrice,
                  String armorType, int defenseRating) {
 
-        super(id, name, description, price);
+        super(id, name, description, goldPrice);
 
         this.armorType = armorType;
         this.defenseRating = defenseRating;
