@@ -13,6 +13,23 @@ public class GameAsset {
         this.goldPrice = goldPrice;
     }
 
+    // Getter methods
+    public int getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public double getGoldPrice() {
+        return goldPrice;
+    }
+
     @Override
     public String toString() {
         return "Asset ID: " + id +

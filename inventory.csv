@@ -1,0 +1,4 @@
+Asset Type,Asset ID,Name,Description,Gold Price,Category,Stats
+"Weapon",101,"Holy sword","a holy sword",200.00,"sword","Damage: 25"
+"Armor",201,"Scalemail","dragon armor",200.00,"chest piece","Defense: 23"
+"Weapon",102,"demon sword","evil sword",2500.00,"","Damage: 32"

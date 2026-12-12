@@ -1,3 +1,4 @@
+
 public class Weapon extends GameAsset {
 
     private String weaponType;
@@ -10,6 +11,15 @@ public class Weapon extends GameAsset {
 
         this.weaponType = weaponType;
         this.damage = damage;
+    }
+
+    // Getter methods
+    public String getWeaponType() {
+        return weaponType;
+    }
+
+    public int getDamage() {
+        return damage;
     }
 
     @Override

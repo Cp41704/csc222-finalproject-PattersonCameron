@@ -1,3 +1,4 @@
+
 public class Armor extends GameAsset {
 
     private String armorType;
@@ -10,6 +11,15 @@ public class Armor extends GameAsset {
 
         this.armorType = armorType;
         this.defenseRating = defenseRating;
+    }
+
+    // Getter methods
+    public String getArmorType() {
+        return armorType;
+    }
+
+    public int getDefenseRating() {
+        return defenseRating;
     }
 
     @Override
